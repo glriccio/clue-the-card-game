@@ -1,0 +1,62 @@
+palettes:
+  - name: global_palette
+    fixed-entries:
+      - color: {index: 0, r: 255, g: 0, b: 128}
+      - color: {index: 1, r: 255, g: 255, b: 255}
+    images: automatic
+
+converts:
+  - name: board
+    palette: global_palette
+    width-and-height: false
+    style: palette
+    bpp: 8
+    compress: zx7
+    images:
+      - GameBoard.png
+
+  - name: sprites
+    palette: global_palette
+    transparent-color-index: 0
+    width-and-height: true
+    style: rlet
+    bpp: 8
+    images:
+      - Background.png
+      - Background_Sideways.png
+      - BackDesign.png
+      - BackDesign_Sideways.png
+      - Clubs.png
+      - Diamonds.png
+      - Hearts.png
+      - Spades.png
+      - Clubs_Sideways.png
+      - Diamonds_Sideways.png
+      - Hearts_Sideways.png
+      - Spades_Sideways.png
+      - Ace.png
+      - Two.png
+      - Three.png
+      - Four.png
+      - Five.png
+      - Six.png
+      - Seven.png
+      - Eight.png
+      - Nine.png
+      - Ten.png
+      - J.png
+      - Q.png
+      - K.png
+      - J_Sideways.png
+      - Q_Sideways.png
+      - K_Sideways.png
+
+outputs:
+  - type: c
+    include-file: gfx.h
+    palettes:
+      - global_palette
+    converts:
+      - board
+      - sprites
+
