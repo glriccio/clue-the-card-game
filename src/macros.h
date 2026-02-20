@@ -86,6 +86,13 @@ typedef int BOOL;
 #define Y           1
 #define VERT_OFFSET 16
 #define TINY_OFFSET 2
+#define SIDE_OFFSET 58
+
+#define STACK_BACK_WIDTH    35
+#define STACK_BACK_HEIGHT   97
+
+#define SIDE_BACK_WIDTH     37
+#define SIDE_BACK_HEIGHT    52
 
 // ----- card structs -----
 struct Card {

@@ -67,7 +67,9 @@ int main() {
     for (int i = 0; i < NUM_STACKS; i++) {
         DrawStack(i);
     }
-    updateDisplay = TRUE;
+    for (int i = 0; i < NUM_SIDE; i++) {
+        DrawSidePile(i);
+    }
 
     while (!gameEnd) {
         if (updateDisplay) {
